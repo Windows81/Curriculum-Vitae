@@ -2,15 +2,20 @@
 
 To render this résumé in PDF format, I use headless Chromium via Playwright.
 
+To render this résumé in PDF format, I use the nearest Chromium browser's headless mode.
+
 You'll need:
 
-- Python 3
-  - The [playwright module](https://playwright.dev/python/)
+- Python 3 and one of
+  - The [`get-chrome-paths` module](https://github.com/Windows81/Get-Chrome-Paths), or
+  - The [Playwright module](https://playwright.dev/python/)
+- A Chromium-based browser that's easy to find
 - A Bash-like shell to run [`_.sh`](_.sh)
 
-```
-pip3 install playwright
-python3 -m playwright install chromium
+```sh
+pip3 install git+https://github.com/Windows81/Get-Chrome-Paths.git
+# ...or...
+pip3 install playwright && python3 -m playwright install chromium
 ```
 
 ## [`_.sh`](_.sh): How to Use
