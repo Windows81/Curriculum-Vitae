@@ -1,2 +1,7 @@
-Python; C++; Rust; Node.js/JavaScript; HTML5/CSS3; PHP; Roblox Lua(u); x86 Assembly
-MongoDB; MySQL; Next.js/React; Docker Compose; Git/GitHub; GNU/Linux; Bash; PowerShell; Android/Linux; FFmpeg
+Python
+C++
+<choice>Node.js|JavaScript</choice>
+Next.js; React
+Rust
+MySQL; MongoDB
+Git; GitHub

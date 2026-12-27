@@ -1,10 +1,11 @@
-Roblox — Software Engineer, Early Career / Intern
-Focus: Lua/Luau, C++, game engine, creator platform, distributed systems, real-time co-experience
+July 2023 thru present
+Roblox Freedom Distribution
+- <a href="https://github.com/Windows81/Roblox-Freedom-Distribution">https://github.com/Windows81/Roblox-Freedom-Distribution</a>
+- I have been <choice>developing|building</choice> games on Roblox from 2013, having had an account since 2008, when the company was a small Silicon-Valley start-up.
+- From 2023, I've built a <choice>full-stack|scalable</choice> application for users to <i>host</i> and <i>join</i> self-hosted, historic versions of Roblox in a local- or wide-area network (171 stars, 38 forks).
+- <choice>Enhanced|Ensured stable</choice> <choice>functionality|performance|standard of quality</choice> through team collaboration, <choice>feature development|x86-assembly patches</choice>, and lots of technical code review.
 
-Roblox Freedom Distribution — creator/maintainer since 2023 (171 stars, 38 forks); self-hosted historic Roblox instances; Python bootstrapper; x86-assembly patches; geometry-compression research; asset pipeline for mesh and .rbxl formats; fair-use legal analysis published.
-
-Don't Wake the Labubus @ INSIDR GAMES — contributed core-loop mechanics; 369,800 plays, ~100,000 Robux revenue, 87% rating; diagnosed hard-to-triage gameplay bugs; balancing discussions.
-
-Webhooky — PHP/MySQL proxy restoring Discord webhook messaging for 200+ Roblox games including major studios after Discord blocked Roblox servers.
-
-Developing on Roblox since 2013; account since 2008.
+Feb 2018 thru Sep 2019
+Webhooky
+- <a href="https://github.com/Windows81/Playing-Webhooky">https://github.com/Windows81/Playing-Webhooky</a>
+- In 2018, when Discord abruptly blocked all webhook activity from Roblox servers, I built a lightweight proxy to suit that need, serving over 200 distinct games, including from major studios such as ROLVe.

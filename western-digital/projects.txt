@@ -1,10 +1,10 @@
-Western Digital (Irvine) — Early Career / Intern, Software Engineering
-Focus: C++, Python test tools, firmware-adjacent systems, GNU/Linux, reliability
+July 2023 thru present
+Roblox Freedom Distribution
+- <a href="https://github.com/Windows81/Roblox-Freedom-Distribution">https://github.com/Windows81/Roblox-Freedom-Distribution</a>
+- <choice>Enhanced|Ensured stable</choice> <choice>functionality|performance|standard of quality</choice> through team collaboration, <choice>feature development|x86-assembly patches</choice>, and lots of technical code review.
+  - Consulted <choice>cutting-edge academic papers to validate geometry-compression algorithms|a legacy C++ codebase to extrapolate compiled-program behavior</choice>.
 
-Roblox Freedom Distribution — systems-level work: x86-assembly patches, geometry-compression algorithms from academic papers, legacy C++ codebase analysis.
-
-Engineering Assistant since 2015 — mission-critical SMB file servers, legacy plugin reverse-engineering and migration, production AutoCAD deliverables.
-
-YuJa disclosure — API access-control analysis at scale (6M+ records), responsible disclosure, patch in ~2 days.
-
-Skills emphasis: C++, Rust, Python, x86 Assembly, GNU/Linux, Bash, Docker Compose, Git.
+Dec 2022
+Responsible Security Disclosure - YuJa API
+- <a href="https://github.com/Windows81/Screwdja-YuJa">https://github.com/Windows81/Screwdja-YuJa</a>
+- I identified and responsibly disclosed a <choice>severe access-control|high-impact</choice> vulnerability in YuJa's API, exposing over 6,000,000 academic videos on the open net; YuJa released a security patch after ~2 days.

@@ -1,8 +1,7 @@
 MS in Computer Engineering
 California State University, Fullerton
-- Expected graduation: [Ahmed to confirm — required for internship eligibility windows]
+- Expected graduation: 2028.
 
 BS in Software Engineering
 University of California, Irvine
-- GPA 3.671.
-- ACM club: presented technical problem-solving approaches for easy and medium LeetCode problems.
+- Completed with a GPA of 3.671.

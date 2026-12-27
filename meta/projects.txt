@@ -1,10 +1,11 @@
-Meta — Software Engineering Intern / Early Career
-Focus: large-scale product engineering, web applications, high-volume servers, Java/Python/C++/JavaScript, data structures and algorithms
+July 2023 thru present
+Roblox Freedom Distribution
+- <a href="https://github.com/Windows81/Roblox-Freedom-Distribution">https://github.com/Windows81/Roblox-Freedom-Distribution</a>
+- From 2023, I've built a <choice>full-stack|scalable</choice> application for users to <i>host</i> and <i>join</i> self-hosted, historic versions of Roblox in a local- or wide-area network (171 stars, 38 forks).
+- Built a <choice>minimally-invasive|automation</choice> asset-processing pipeline for <choice>DCC|proprietary</choice> <choice>3D|3-dimensional</choice> mesh and <choice>place-archive|<code>.rbxl</code></choice> formats, <choice>promoting code hygiene|promoting product quality</choice>.
 
-Roblox Freedom Distribution — full-stack application (171 GitHub stars, 38 forks) for hosting and joining self-hosted historic Roblox instances over LAN/WAN; Python bootstrapper for clients and servers; asset-processing pipeline for proprietary 3D mesh and place-archive formats.
-
-GoAnimate Wrapper — Node.js server backend interoperating with Vyond's Legacy Video Maker; reverse-engineered Flash/ActionScript; 21,000+ YouTube results for Wrapper and successors by May 2021.
-
-GameIn capstone — mobile-responsive Next.js/React pages from team mockups, presented to ~50 students and families.
-
-Bring Back Buffets — mobile web ordering app with separate customer, cashier, and back-of-house interfaces.
+Dec 2022
+Responsible Security Disclosure - YuJa API
+- <a href="https://github.com/Windows81/Screwdja-YuJa">https://github.com/Windows81/Screwdja-YuJa</a>
+- I identified and responsibly disclosed a <choice>severe access-control|high-impact</choice> vulnerability in YuJa's API, exposing over 6,000,000 academic videos, including private recordings of students taking proctored exams, on the open net.
+- YuJa released a security patch after ~2 days, closing the loop-hole for good.

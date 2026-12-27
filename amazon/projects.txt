@@ -1,10 +1,10 @@
-Amazon — SDE Intern / Early Career
-Focus: distributed systems, Java/Python/C++, customer obsession, ownership, operational excellence
+Dec 2019 thru Nov 2020
+GoAnimate Wrapper
+- <a href="https://github.com/GoAnimate-Wrapper/GoAnimate-Wrapper">https://github.com/GoAnimate-Wrapper/GoAnimate-Wrapper</a>
+- GoAnimate Wrapper is a server-backend application designed to interop with Vyond's Legacy Video Maker, reverse-engineering Flash files and analysing legacy ActionScript code.
+- Created and scaled a modern <choice>Node.js|JavaScript</choice> interface replicating GoAnimate's back-end functionalities; by May 2021, over 21,000 results would appear on a YouTube query for Wrapper and its successors.
 
-GoAnimate Wrapper — scaled Node.js backend replacing discontinued server; community-maintained; hundreds of video experiences delivered.
-
-YuJa responsible disclosure — found severe access-control flaw exposing 6,000,000+ academic videos; patched in ~2 days.
-
-Bring Back Buffets — end-to-end mobile ordering system for customers, cashiers, and back-of-house during Covid closures.
-
-Roblox Freedom Distribution — owned full-stack product end to end since 2023, 171 stars / 38 forks, active user community.
+Dec 2022
+Responsible Security Disclosure - YuJa API
+- <a href="https://github.com/Windows81/Screwdja-YuJa">https://github.com/Windows81/Screwdja-YuJa</a>
+- I identified and responsibly disclosed a <choice>severe access-control|high-impact</choice> vulnerability in YuJa's API, exposing over 6,000,000 academic videos on the open net; YuJa released a security patch after ~2 days.

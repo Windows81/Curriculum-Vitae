@@ -1,10 +1,10 @@
-Blizzard Entertainment (Irvine) — 2027 Summer Internships
-Focus: Python/C++, tools and pipelines, data platform engineering, game development
+July 2023 thru present
+Roblox Freedom Distribution
+- <a href="https://github.com/Windows81/Roblox-Freedom-Distribution">https://github.com/Windows81/Roblox-Freedom-Distribution</a>
+- Built a <choice>minimally-invasive|automation</choice> asset-processing pipeline for <choice>DCC|proprietary</choice> <choice>3D|3-dimensional</choice> mesh and <choice>place-archive|<code>.rbxl</code></choice> formats, <choice>promoting code hygiene|promoting product quality</choice>.
+- <choice>Enhanced|Ensured stable</choice> <choice>functionality|performance</choice> through team collaboration, <choice>feature development|x86-assembly patches</choice>, and lots of technical code review.
 
-Roblox Freedom Distribution — asset-processing pipeline for proprietary 3D mesh/place formats; Python bootstrapper; technical code review with collaborators.
-
-Don't Wake the Labubus — gameplay systems, bug diagnosis, balancing; 369,800 plays, 87% rating.
-
-GoAnimate Wrapper — reverse-engineered legacy Flash/ActionScript; built modern Node.js replacement backend.
-
-Tubeup — patched upstream Python utility (478 stars) crash on invalid media; pull request merged.
+Dec 2019 thru Nov 2020
+GoAnimate Wrapper
+- <a href="https://github.com/GoAnimate-Wrapper/GoAnimate-Wrapper">https://github.com/GoAnimate-Wrapper/GoAnimate-Wrapper</a>
+- Reverse-engineered Flash files and analysed legacy ActionScript code to build a modern <choice>Node.js|JavaScript</choice> interface replicating GoAnimate's back-end functionalities for Vyond's Legacy Video Maker.

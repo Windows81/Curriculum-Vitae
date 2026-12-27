@@ -1,10 +1,9 @@
-Microsoft — Software Engineering Intern / Early Career
-Focus: Azure, Surface, accessibility, C++/C#/Python, developer tools, inclusive design
+2026 thru present
+Azure Voice Dictation on Surface Duo
+- Built a custom open-code dictation workflow using Microsoft Azure speech services on dual-screen Android hardware, exploring how voice input can work across both screens of the device.
 
-Azure voice/dictation setup on Surface Duo — custom open-code dictation workflow using Microsoft Azure speech services on dual-screen Android hardware. [Ahmed: add one sentence on what it does beyond built-in dictation, plus demo link.]
-
-Roblox Freedom Distribution — Python full-stack launcher (171 stars, 38 forks), cross-platform connectivity for clients and self-hosted servers.
-
-Engineering Assistant tooling — reverse-engineered legacy AutoCAD plugins for modern toolchain migration; manages SMB file servers with data since 2003.
-
-CSU Fullerton research — Java brain-computer interface for users with limited mobility; designed calibration UI.
+July 2023 thru present
+Roblox Freedom Distribution
+- <a href="https://github.com/Windows81/Roblox-Freedom-Distribution">https://github.com/Windows81/Roblox-Freedom-Distribution</a>
+- From 2023, I've built a <choice>full-stack|scalable</choice> application for users to <i>host</i> and <i>join</i> self-hosted, historic versions of Roblox in a local- or wide-area network (171 stars, 38 forks).
+  - Created a Python bootstrapper, dually for <choice>clients|end users</choice> and <choice>servers|custom backends</choice>, to enable seamless connectivity.
