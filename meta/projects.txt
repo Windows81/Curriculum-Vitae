@@ -1,0 +1,10 @@
+Meta — Software Engineering Intern / Early Career
+Focus: large-scale product engineering, web applications, high-volume servers, Java/Python/C++/JavaScript, data structures and algorithms
+
+Roblox Freedom Distribution — full-stack application (171 GitHub stars, 38 forks) for hosting and joining self-hosted historic Roblox instances over LAN/WAN; Python bootstrapper for clients and servers; asset-processing pipeline for proprietary 3D mesh and place-archive formats.
+
+GoAnimate Wrapper — Node.js server backend interoperating with Vyond's Legacy Video Maker; reverse-engineered Flash/ActionScript; 21,000+ YouTube results for Wrapper and successors by May 2021.
+
+GameIn capstone — mobile-responsive Next.js/React pages from team mockups, presented to ~50 students and families.
+
+Bring Back Buffets — mobile web ordering app with separate customer, cashier, and back-of-house interfaces.

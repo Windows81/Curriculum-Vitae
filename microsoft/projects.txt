@@ -1,0 +1,10 @@
+Microsoft — Software Engineering Intern / Early Career
+Focus: Azure, Surface, accessibility, C++/C#/Python, developer tools, inclusive design
+
+Azure voice/dictation setup on Surface Duo — custom open-code dictation workflow using Microsoft Azure speech services on dual-screen Android hardware. [Ahmed: add one sentence on what it does beyond built-in dictation, plus demo link.]
+
+Roblox Freedom Distribution — Python full-stack launcher (171 stars, 38 forks), cross-platform connectivity for clients and self-hosted servers.
+
+Engineering Assistant tooling — reverse-engineered legacy AutoCAD plugins for modern toolchain migration; manages SMB file servers with data since 2003.
+
+CSU Fullerton research — Java brain-computer interface for users with limited mobility; designed calibration UI.

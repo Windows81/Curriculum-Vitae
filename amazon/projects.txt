@@ -1,0 +1,10 @@
+Amazon — SDE Intern / Early Career
+Focus: distributed systems, Java/Python/C++, customer obsession, ownership, operational excellence
+
+GoAnimate Wrapper — scaled Node.js backend replacing discontinued server; community-maintained; hundreds of video experiences delivered.
+
+YuJa responsible disclosure — found severe access-control flaw exposing 6,000,000+ academic videos; patched in ~2 days.
+
+Bring Back Buffets — end-to-end mobile ordering system for customers, cashiers, and back-of-house during Covid closures.
+
+Roblox Freedom Distribution — owned full-stack product end to end since 2023, 171 stars / 38 forks, active user community.

@@ -1,0 +1,19 @@
+Ahmed Abo-Shadi
+Yorba Linda, CA | aboshadi.n.ahmed@gmail.com | +1 (714) 463-5142
+linkedin.com/in/visualplugin | github.com/Windows81
+
+Senior Threat Intelligence Analyst - Game Security
+Rockstar Games - Carlsbad, CA
+
+Dear Rockstar Games Hiring Team,
+
+I am a graduate student at CSU Fullerton with a BS in Software Engineering. I am very passionate about digging into systems and probing Windows programs and web APIs to understand how developers build products in practice. I am based in Yorba Linda, within commuting distance of Carlsbad, and I am a US citizen who does not require sponsorship.
+
+That interest led me to responsibly disclose an access-control vulnerability in the YuJa API in December 2022. The flaw exposed more than 6,000,000 private academic recordings. I traced it through code analysis, worked with the vendor, and YuJa released a patch within about two days.
+
+I also built a Rust command-line tool for my RBXL Version Forensics project. It parses binary Roblox files and infers the Studio version from structural properties. I benchmarked it against 10,285 files in roughly 4.5 minutes using a modified deserializer that inspects property names without parsing full values. Both projects taught me to look for how systems can be manipulated and how to detect it: the same instinct behind investigating threats and protecting players.
+
+Let's get in touch.
+
+Sincerely,
+Ahmed Abo-Shadi

@@ -1,0 +1,21 @@
+Ahmed Abo-Shadi
+Yorba Linda, CA | aboshadi.n.ahmed@gmail.com | +1 (714) 463-5142 linkedin.com/in/visualplugin | github.com/Windows81
+
+Senior Server Engineer - NBA 2K Visual Concepts - Irvine, CA
+
+Dear Visual Concepts Hiring Team,
+
+I am applying for the Senior Server Engineer role on NBA 2K. I am a graduate student in Computer Engineering at CSU Fullerton, with a BS in Software Engineering from UC Irvine, and I live in Yorba Linda, about half an hour from the Irvine studio. I am a US citizen and will not need sponsorship.
+
+Most of my server work has been keeping backends alive for games that other people were already playing. From 2018 to 2019 I ran Webhooky, a PHP and MySQL webhook proxy that connected Discord to Roblox, and more than 200 live games used it to pass events between the two platforms. That work taught me the part of server engineering a design document leaves out: connections drop, clients retry on their own schedule, and the slow part is usually found by triaging latency hidden inside the database.
+
+Since 2023 I have maintained Roblox Freedom Distribution, a self-hosting stack for historic Roblox versions. The Python bootstrapper provisions the whole service from nothing, and the repository has 163 stars on GitHub, so strangers read and run the code. That is a stricter reviewer than any code review I have had at work.
+
+I ship games as well as their plumbing. Don't Wake the Labubus, which I built with INSIDR Games in 2025, reached 369,800 plays and an 87% rating.
+
+Alongside that I have worked at Professional Engineering Center since 2015, where I maintain the file servers the office actually depends on and reverse engineered legacy AutoCAD plugins so they run on current releases. The common thread across all of it is C++, Python, MySQL and the willingness to sit with a system until its behaviour makes sense.
+
+Let's get in touch.
+
+Sincerely,
+Ahmed Abo-Shadi

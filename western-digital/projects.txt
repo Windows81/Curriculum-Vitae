@@ -1,0 +1,10 @@
+Western Digital (Irvine) — Early Career / Intern, Software Engineering
+Focus: C++, Python test tools, firmware-adjacent systems, GNU/Linux, reliability
+
+Roblox Freedom Distribution — systems-level work: x86-assembly patches, geometry-compression algorithms from academic papers, legacy C++ codebase analysis.
+
+Engineering Assistant since 2015 — mission-critical SMB file servers, legacy plugin reverse-engineering and migration, production AutoCAD deliverables.
+
+YuJa disclosure — API access-control analysis at scale (6M+ records), responsible disclosure, patch in ~2 days.
+
+Skills emphasis: C++, Rust, Python, x86 Assembly, GNU/Linux, Bash, Docker Compose, Git.

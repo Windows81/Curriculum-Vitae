@@ -1,0 +1,10 @@
+Blizzard Entertainment (Irvine) — 2027 Summer Internships
+Focus: Python/C++, tools and pipelines, data platform engineering, game development
+
+Roblox Freedom Distribution — asset-processing pipeline for proprietary 3D mesh/place formats; Python bootstrapper; technical code review with collaborators.
+
+Don't Wake the Labubus — gameplay systems, bug diagnosis, balancing; 369,800 plays, 87% rating.
+
+GoAnimate Wrapper — reverse-engineered legacy Flash/ActionScript; built modern Node.js replacement backend.
+
+Tubeup — patched upstream Python utility (478 stars) crash on invalid media; pull request merged.

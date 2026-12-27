@@ -1,15 +1,18 @@
 #!/bin/bash
 temp=_current_cv_profile.txt
 dir="$(realpath -e "$(dirname "$0")")"
-exe="$(python3 -m get_chrome_paths | head -n 1)"
+exe="$(python3 -m get_chrome_paths 2>/dev/null | head -n 1)"
+[ -z "$exe" ] && exe="$(command -v chromium || command -v chromium-browser || command -v google-chrome || true)"
 
 print_cv() {
     echo -n "$1" > "$temp"
-    if [ -n $exe ]; then
-        $exe --headless --allow-chrome-scheme-url \
+    if [ -n "$exe" ]; then
+        sandbox_flag=""
+        [ "$(id -u)" = "0" ] && sandbox_flag="--no-sandbox"
+        "$exe" --headless $sandbox_flag --allow-chrome-scheme-url \
             --print-to-pdf="$dir/$1.pdf" --disable-web-security \
             --allow-file-access-from-files --timeout=5000 \
-            --homepage "$dir/index.html"
+            "file://$dir/index.html?cvProfile=$1"
 
     # Uses Playwright if we can't get an installed Chromium browser to help us directly.
     else
@@ -27,7 +30,7 @@ print_cv() {
         browser.close()
 PY
     fi
-    rm "$temp"
+    rm -f "$temp"
 }
 
 case "$1" in
@@ -42,12 +45,10 @@ case "$1" in
         rm -r -f "$cv_name"
         ;;
     all)
-        for cv_name in $(
-            find.exe . \
-                -maxdepth 1 -type d ! \
-                -name old ! -name '.*' \
-                -printf "%f\n"
-            ); do
+        for cv_name in */; do
+            cv_name="${cv_name%/}"
+            [ "$cv_name" = "old" ] && continue
+            [ -d "$cv_name" ] || continue
             print_cv "$cv_name"
         done
         ;;

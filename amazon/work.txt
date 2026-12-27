@@ -1,0 +1,14 @@
+Sep thru Nov 2025
+Don't Wake the Labubus @ INSIDR GAMES
+- Contributed to a Roblox game reaching 369,800 plays and ~100,000 Robux in revenue, with an 87% rating.
+- Integrated core-loop mechanics; diagnosed and fixed difficult-to-triage bugs; participated in balancing and asset-selection discussions.
+
+June 2015 thru present
+Engineering Assistant @ Professional Engineering Center
+- Manage mission-critical SMB-compatible file servers with confidential data going back to 2003.
+- Translate hand-drawn sketches into production-ready AutoCAD drawings for licensed-engineer review.
+- Reverse-engineered legacy plugins to support modern AutoCAD, enabling full toolchain migration.
+
+April 2016 thru present
+On-call Designer @ Islamic Institute of Orange County et al.
+- Graphic design for printed and digital materials (Affinity Photo, Canva); marketing copy for affiliated non-profits; real-estate visuals for Berkshire Hathaway agents.

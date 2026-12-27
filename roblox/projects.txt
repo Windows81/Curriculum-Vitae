@@ -1,0 +1,10 @@
+Roblox — Software Engineer, Early Career / Intern
+Focus: Lua/Luau, C++, game engine, creator platform, distributed systems, real-time co-experience
+
+Roblox Freedom Distribution — creator/maintainer since 2023 (171 stars, 38 forks); self-hosted historic Roblox instances; Python bootstrapper; x86-assembly patches; geometry-compression research; asset pipeline for mesh and .rbxl formats; fair-use legal analysis published.
+
+Don't Wake the Labubus @ INSIDR GAMES — contributed core-loop mechanics; 369,800 plays, ~100,000 Robux revenue, 87% rating; diagnosed hard-to-triage gameplay bugs; balancing discussions.
+
+Webhooky — PHP/MySQL proxy restoring Discord webhook messaging for 200+ Roblox games including major studios after Discord blocked Roblox servers.
+
+Developing on Roblox since 2013; account since 2008.

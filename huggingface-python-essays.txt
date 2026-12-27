@@ -1,0 +1,13 @@
+ESSAY 1 (Why Hugging Face / biggest difference) — must start with exact phrase:
+GPU-poor and proud 🤗. I build and reverse-engineer systems on modest hardware, which taught me to care about efficiency in ways a large-cluster workflow never would. My recent work includes a Python full-stack bootstrapper for self-hosted game instances with TCP/UDP networking, and a Rust CLI that benchmarks binary-file parsing across 10,285 samples in about 4.5 minutes. Both came from squeezing real work out of limited resources, and both are on my GitHub. I would make the biggest difference in your ML developer-tools work by bringing that hands-on, from-first-principles approach to open-source tooling.
+
+ESSAY 2 (2-3 open-source contributions with links):
+Here are three contributions with links:
+
+1. Roblox Freedom Distribution — https://github.com/Windows81/Roblox-Freedom-Distribution (163 stars). I authored and maintain this full-stack Python bootstrapper and client-server system for self-hosted game instances, including TCP/UDP networking, an HTTPS web server, configurable ports, and automated remote-asset serialization. I also wrote the accompanying code-analysis guides in https://github.com/Windows81/Roblox-Freedom-Distribution-Guides.
+
+2. ATS-Scrapers — https://github.com/Windows81/ATS-Scrapers. I added command-line aliases to this LLM-assisted project that builds an open-source dataset of job postings from public applicant-tracking-system APIs.
+
+3. AutoDesk-NLM — https://github.com/Windows81/AutoDesk-NLM (33 stars). I modified and improved the portability of this network-license-manager automation tool.
+
+On each, I handled design and implementation directly, from reading the underlying protocol or format through to the shipped code and documentation.
